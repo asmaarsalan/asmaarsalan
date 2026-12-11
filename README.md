@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Asma Arsalan 👋
 
-<!--
-**asmaarsalan/asmaarsalan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Mobile Application Developer | Android & iOS
 
-Here are some ideas to get you started:
+I'm a technology professional transitioning into mobile application development, with a background in software testing, web development, data analytics and project coordination.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently developing my skills in Android development with Kotlin and Jetpack Compose, alongside iOS development using Swift and SwiftUI.
+
+### 💻 Technical Skills
+
+- **Mobile Development:** Kotlin, Android Studio, Jetpack Compose, Swift, SwiftUI
+- **Architecture:** MVVM, ViewModel, Repository Pattern
+- **APIs:** REST APIs, Retrofit, JSON, Gson
+- **Databases:** Room, SQLite, SQL, PostgreSQL, MongoDB
+- **Cloud & Tools:** Microsoft Azure, Git, GitHub
+- **Other:** HTML, CSS, JavaScript, Software Testing
+
+### 🚀 Featured Projects
+
+- **Product Explorer:** Android application using Retrofit, Gson, Room Database and Jetpack Compose.
+- **Travelers:** Android application built with Kotlin, Jetpack Compose, ViewModel and Repository architecture.
+- **Cash Register:** Android application developed using Kotlin, Jetpack Compose and MVVM.
+
+### 🎓 Education
+
+- Mobile Application and Azure Cloud Developer Training Program – Seneca Polytechnic
+- Diploma in Big Data Analytics
+- BSc (Honours) in Business Informatics
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/asmaarsalan
+- LinkedIn: https://www.linkedin.com/in/asma-arsalan-n8759a0/
