@@ -17,9 +17,11 @@ Currently developing my skills in Android development with Kotlin and Jetpack Co
 
 ### 🚀 Featured Projects
 
-- **Product Explorer:** Android application using Retrofit, Gson, Room Database and Jetpack Compose.
-- **Travelers:** Android application built with Kotlin, Jetpack Compose, ViewModel and Repository architecture.
-- **Cash Register:** Android application developed using Kotlin, Jetpack Compose and MVVM.
+- **[Product Explorer](https://github.com/asmaarsalan/ProductExplorer):** Android application using Retrofit, Gson, Room Database and Jetpack Compose.
+
+- **Travelers:** Android application built with Kotlin, Jetpack Compose, ViewModel and Repository architecture. (Private team repository.)
+
+- **[Cash Register](https://github.com/asmaarsalan/CashRegister):** Android application developed using Kotlin, Jetpack Compose and MVVM.
 
 ### 🎓 Education
 
