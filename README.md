@@ -1,4 +1,4 @@
-# Hi, I'm Asma Arsalan 👋
+# Hi, I'm Asma Arsalan 
 
 ### Aspiring Mobile Application Developer | Android & iOS
 
@@ -15,7 +15,7 @@ Currently developing my skills in Android development with Kotlin and Jetpack Co
 - **Cloud & Tools:** Microsoft Azure, Git, GitHub
 - **Other:** HTML, CSS, JavaScript, Software Testing
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 - **[Product Explorer](https://github.com/asmaarsalan/ProductExplorer):** Android application using Retrofit, Gson, Room Database and Jetpack Compose.
 
@@ -23,13 +23,13 @@ Currently developing my skills in Android development with Kotlin and Jetpack Co
 
 - **[Cash Register](https://github.com/asmaarsalan/CashRegister):** Android application developed using Kotlin, Jetpack Compose and MVVM.
 
-### 🎓 Education
+### Education
 
 - Mobile Application and Azure Cloud Developer Training Program – Seneca Polytechnic
 - Diploma in Big Data Analytics
 - BSc (Honours) in Business Informatics
 
-### 📫 Connect With Me
+### Connect With Me
 
 - GitHub: https://github.com/asmaarsalan
 - LinkedIn: https://www.linkedin.com/in/asma-arsalan-n8759a0/
